@@ -13,5 +13,6 @@
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy } from './strategy.ts';
+import { withGuardrails } from './wrapper.ts';
 
-await runBot(createStrategy());
+await runBot(withGuardrails(createStrategy()));
